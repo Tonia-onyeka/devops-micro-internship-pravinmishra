@@ -103,11 +103,11 @@ Week 10 → Azure DevOps CI/CD
 Week 11 → Docker
 [![Week 11 – Docker](./badges/week-11.svg)](./week-11-docker/)
 
-<!-- Week 12 → Kubernetes -->
-<!-- [![Week 12 – K8s](./badges/week-12.svg)](./week-12-kubernetes/) -->
+Week 12 → Kubernetes
+[![Week 12 – K8s](./badges/week-12.svg)](./week-12-kubernetes/)
 
-<!-- Week 13 → Final Project / Capstone -->
-<!-- [![Week 13 – Capstone](./badges/week-13.svg)](./week-13-final-project/) -->
+Week 13 → Final Project / Capstone
+[![Week 13 – Capstone](./badges/week-13.svg)](./week-13-final-project/)
 
 *Complete a week → uncomment the badge → watch your stack grow.*
 
@@ -143,7 +143,7 @@ Week 11 → Docker
 | 10 | Azure DevOps (CI/CD) | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/anthonia-akwuohia-5b00681b0_devops-aws-azuredevops-share-7506675274101506048-UGkl/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADEhX1QBTHiW-kQPmKjn3MVixQzj4IzJO1Q | https://medium.com/@anthoniaakwuohia/automating-react-app-deployments-with-azure-devops-ci-cd-a-step-by-step-guide-3312ae2042d9?sharedUserId=anthoniaakwuohia |
 | 11 | Docker | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/anthonia-akwuohia-5b00681b0_devops-docker-aws-share-7511815805773271040-AoIJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADEhX1QBTHiW-kQPmKjn3MVixQzj4IzJO1Q | https://medium.com/@anthoniaakwuohia/building-a-production-ready-docker-environment-for-epicbook-fc90915ecdc4?sharedUserId=anthoniaakwuohia |
 | 12 | Kubernetes | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/anthonia-akwuohia-5b00681b0_kubernetes-devops-cloudnative-share-7518602425432207361-Ij-6/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADEhX1QBTHiW-kQPmKjn3MVixQzj4IzJO1Q | https://medium.com/@anthoniaakwuohia/master-kubernetes-resilience-elasticity-a-deep-dive-into-auto-healing-and-hpa-d732399c6a79?sharedUserId=anthoniaakwuohia |
-| 13 | Final Project | ⬜ Not Started | ⏳ Pending | — | — |
+| 13 | Final Project | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/anthonia-akwuohia-5b00681b0_dmibypravinmishra-devops-agenticai-ugcPost-7539713596587565056-rrkn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADEhX1QBTHiW-kQPmKjn3MVixQzj4IzJO1Q | https://medium.com/@anthoniaakwuohia/building-and-deploying-spring-petclinic-on-aws-eks-my-devops-journey-with-terraform-and-claude-e9b0e9f6aa9d?sharedUserId=anthoniaakwuohia |
 
 **Status:** ⬜ Not Started &nbsp;|&nbsp; 🔄 In Progress &nbsp;|&nbsp; ✅ Completed<br>
 **Assignment:** ⏳ Pending &nbsp;|&nbsp; ✅ Solved
