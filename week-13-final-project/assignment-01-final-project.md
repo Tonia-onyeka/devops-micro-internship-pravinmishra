@@ -447,7 +447,6 @@ The Dev environment uses variables including:
 
 Sensitive inputs are supplied through environment variables rather than included in the submission. These include:
 
-- `TF_VAR_openai_api_key`
 - `TF_VAR_config_server_git_username`
 - `TF_VAR_config_server_git_password`
 
@@ -516,8 +515,6 @@ The main resources included:
 The Terraform apply completed successfully, reporting **16 resources added, 0 changed and 0 destroyed** in the captured provisioning evidence.
 
 **Evidence:**
-- A4-1 — Successful Infrastructure Provisioning.
-- A4-2a to A4-2e — EKS cluster, EC2 worker nodes, RDS, ECR repositories and Application Load Balancer.
 
 #### Screenshot A4-1 — Successful Infrastructure Provisioning
 
@@ -530,6 +527,11 @@ Include the reviewed plan summary if your workflow uses a plan and approval step
 ![Screenshot](screenshots/A4-1-infrastructure-provisioningApply%20(1).png)
 
 ![Screenshot](screenshots/A4-1-infrastructure-provisioningApply%20(2).png)
+
+![Screenshot](screenshots/ODIC%20PLAN1.png)
+
+![Screenshot](screenshots/ODIC%20APPLY%201.png)
+
 ---
 
 #### Screenshot A4-2 — Cloud Resources
@@ -594,15 +596,14 @@ Seven application services were deployed and verified in the Dev environment:
 The GenAI service is defined in the platform configuration but was not deployed because its required OpenAI API secret was not configured.
 
 **Evidence:**
-- A4-3a — CI image build, security scanning and push to ECR.
-- A4-3b — ArgoCD application deployment and synchronisation.
-- A4-4 — Kubernetes pod status.
 
 #### Screenshots A4-3 — Build and Application Deployment
 
 Add a screenshot of your successful image build-and-push workflow and a screenshot showing the application deployment succeeded. For the reference workflow, show GitHub Actions and ArgoCD applications marked `Synced` and `Healthy`. If you chose different tools, show equivalent results and explain the choice in your architecture decisions.
 
 ![Screenshot](screenshots/A4-3a-CI-Build-and-Push.png)
+
+![Screenshot](screenshots/Platform-image-app-built.png)
 
 
 ![Screenshot](screenshots/A4-3a-ci-build-and-push-details-ECR.png)
